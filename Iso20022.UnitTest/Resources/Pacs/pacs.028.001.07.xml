@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ns0:Document xmlns:ns0="urn:iso:std:iso:20022:tech:xsd:pacs.028.001.07">
+  <ns0:FIToFIPmtStsReq>
+    <ns0:GrpHdr><ns0:MsgId>STATUS-REQ-001</ns0:MsgId><ns0:CreDtTm>2026-12-07T20:19:41Z</ns0:CreDtTm></ns0:GrpHdr>
+    <ns0:TxInf><ns0:StsReqId>STS-REQ-001</ns0:StsReqId><ns0:OrgnlInstrId>INSTR-001</ns0:OrgnlInstrId><ns0:OrgnlEndToEndId>E2E-001</ns0:OrgnlEndToEndId><ns0:OrgnlTxId>TX-001</ns0:OrgnlTxId></ns0:TxInf>
+  </ns0:FIToFIPmtStsReq>
+</ns0:Document>
