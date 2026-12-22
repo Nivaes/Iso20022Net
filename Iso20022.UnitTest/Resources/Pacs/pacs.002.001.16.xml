@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.002.001.16">
+  <FIToFIPmtStsRpt>
+    <GrpHdr><MsgId>STATUS-002</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm></GrpHdr>
+    <TxInfAndSts><OrgnlInstrId>INSTR-001</OrgnlInstrId><OrgnlEndToEndId>E2E-001</OrgnlEndToEndId><TxSts>ACSC</TxSts></TxInfAndSts>
+  </FIToFIPmtStsRpt>
+</Document>

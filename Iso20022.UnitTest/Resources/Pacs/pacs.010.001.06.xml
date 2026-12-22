@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.010.001.06">
+  <FIDrctDbt>
+    <GrpHdr><MsgId>FI-DD-001</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm><NbOfTxs>1</NbOfTxs></GrpHdr>
+    <CdtInstr><CdtId>FI-DD-INSTR-001</CdtId><Cdtr><FinInstnId><BICFI>BOFAUS3N</BICFI></FinInstnId></Cdtr><DrctDbtTxInf><PmtId><InstrId>FI-DD-PMT-001</InstrId><EndToEndId>FI-DD-E2E-001</EndToEndId></PmtId><IntrBkSttlmAmt Ccy="EUR">125.50</IntrBkSttlmAmt><Dbtr><FinInstnId><BICFI>DEUTDEFF</BICFI></FinInstnId></Dbtr></DrctDbtTxInf></CdtInstr>
+  </FIDrctDbt>
+</Document>

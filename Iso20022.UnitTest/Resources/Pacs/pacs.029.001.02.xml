@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.029.001.02">
+  <MulSttlmReq>
+    <GrpHdr><MsgId>MULTI-STTL-001</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm><NbOfSttlmReqs>1</NbOfSttlmReqs></GrpHdr>
+    <SttlmReq><InstrId>MULTI-INSTR-001</InstrId><MvmntRcrd><Id>MOV-001</Id><Amt><Amt Ccy="EUR">125.50</Amt><CdtDbt>CRDT</CdtDbt></Amt></MvmntRcrd><MvmntRcrd><Id>MOV-002</Id><Amt><Amt Ccy="EUR">125.50</Amt><CdtDbt>DBIT</CdtDbt></Amt></MvmntRcrd></SttlmReq>
+  </MulSttlmReq>
+</Document>

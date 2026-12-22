@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.14">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr><MsgId>CREDIT-001</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>CLRG</SttlmMtd></SttlmInf></GrpHdr>
+    <CdtTrfTxInf><PmtId><InstrId>INSTR-001</InstrId><EndToEndId>E2E-001</EndToEndId><TxId>TX-001</TxId></PmtId><IntrBkSttlmAmt Ccy="EUR">125.50</IntrBkSttlmAmt><ChrgBr>SHAR</ChrgBr><Dbtr><Nm>Example Debtor</Nm></Dbtr><DbtrAgt><FinInstnId><BICFI>DEUTDEFF</BICFI></FinInstnId></DbtrAgt><CdtrAgt><FinInstnId><BICFI>BOFAUS3N</BICFI></FinInstnId></CdtrAgt><Cdtr><Nm>Example Creditor</Nm></Cdtr><CdtrAcct><Id><IBAN>US64SVBKUS6S3300000000000</IBAN></Id></CdtrAcct></CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

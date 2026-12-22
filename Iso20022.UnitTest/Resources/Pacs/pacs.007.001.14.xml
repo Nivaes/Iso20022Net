@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.007.001.14">
+  <FIToFIPmtRvsl>
+    <GrpHdr><MsgId>REVERSAL-001</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>CLRG</SttlmMtd></SttlmInf></GrpHdr>
+    <TxInf><OrgnlInstrId>INSTR-001</OrgnlInstrId><OrgnlEndToEndId>E2E-001</OrgnlEndToEndId><RvsdIntrBkSttlmAmt Ccy="EUR">125.50</RvsdIntrBkSttlmAmt><RvslRsnInf><Rsn><Cd>DUPL</Cd></Rsn></RvslRsnInf></TxInf>
+  </FIToFIPmtRvsl>
+</Document>
