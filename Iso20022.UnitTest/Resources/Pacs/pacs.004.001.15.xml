@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ns0:Document xmlns:ns0="urn:iso:std:iso:20022:tech:xsd:pacs.004.001.15">
-  <ns0:PmtRtr>
-    <ns0:GrpHdr><ns0:MsgId>RETURN-001</ns0:MsgId><ns0:CreDtTm>2026-12-07T20:19:41Z</ns0:CreDtTm><ns0:NbOfTxs>1</ns0:NbOfTxs><ns0:SttlmInf><ns0:SttlmMtd>CLRG</ns0:SttlmMtd></ns0:SttlmInf></ns0:GrpHdr>
-    <ns0:TxInf><ns0:OrgnlInstrId>INSTR-001</ns0:OrgnlInstrId><ns0:OrgnlEndToEndId>E2E-001</ns0:OrgnlEndToEndId><ns0:RtrdIntrBkSttlmAmt Ccy="EUR">125.50</ns0:RtrdIntrBkSttlmAmt><ns0:RtrRsnInf><ns0:Rsn><ns0:Cd>DUPL</ns0:Cd></ns0:Rsn></ns0:RtrRsnInf></ns0:TxInf>
-  </ns0:PmtRtr>
-</ns0:Document>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.004.001.15">
+  <PmtRtr>
+    <GrpHdr><MsgId>RETURN-001</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>CLRG</SttlmMtd></SttlmInf></GrpHdr>
+    <TxInf><OrgnlInstrId>INSTR-001</OrgnlInstrId><OrgnlEndToEndId>E2E-001</OrgnlEndToEndId><RtrdIntrBkSttlmAmt Ccy="EUR">125.50</RtrdIntrBkSttlmAmt><RtrRsnInf><Rsn><Cd>DUPL</Cd></Rsn></RtrRsnInf></TxInf>
+  </PmtRtr>
+</Document>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ns0:Document xmlns:ns0="urn:iso:std:iso:20022:tech:xsd:pacs.003.001.12">
-  <ns0:FIToFICstmrDrctDbt>
-    <ns0:GrpHdr><ns0:MsgId>DD-001</ns0:MsgId><ns0:CreDtTm>2026-12-07T20:19:41Z</ns0:CreDtTm><ns0:NbOfTxs>1</ns0:NbOfTxs><ns0:SttlmInf><ns0:SttlmMtd>CLRG</ns0:SttlmMtd></ns0:SttlmInf></ns0:GrpHdr>
-    <ns0:DrctDbtTxInf><ns0:PmtId><ns0:InstrId>DD-INSTR-001</ns0:InstrId><ns0:EndToEndId>DD-E2E-001</ns0:EndToEndId></ns0:PmtId><ns0:IntrBkSttlmAmt Ccy="EUR">125.50</ns0:IntrBkSttlmAmt><ns0:ChrgBr>SHAR</ns0:ChrgBr><ns0:Cdtr><ns0:Nm>Example Creditor</ns0:Nm></ns0:Cdtr><ns0:CdtrAgt><ns0:FinInstnId><ns0:BICFI>BOFAUS3N</ns0:BICFI></ns0:FinInstnId></ns0:CdtrAgt><ns0:Dbtr><ns0:Nm>Example Debtor</ns0:Nm></ns0:Dbtr><ns0:DbtrAcct><ns0:Id><ns0:IBAN>DE89370400440532013000</ns0:IBAN></ns0:Id></ns0:DbtrAcct><ns0:DbtrAgt><ns0:FinInstnId><ns0:BICFI>DEUTDEFF</ns0:BICFI></ns0:FinInstnId></ns0:DbtrAgt></ns0:DrctDbtTxInf>
-  </ns0:FIToFICstmrDrctDbt>
-</ns0:Document>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.003.001.12">
+  <FIToFICstmrDrctDbt>
+    <GrpHdr><MsgId>DD-001</MsgId><CreDtTm>2026-12-07T20:19:41Z</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>CLRG</SttlmMtd></SttlmInf></GrpHdr>
+    <DrctDbtTxInf><PmtId><InstrId>DD-INSTR-001</InstrId><EndToEndId>DD-E2E-001</EndToEndId></PmtId><IntrBkSttlmAmt Ccy="EUR">125.50</IntrBkSttlmAmt><ChrgBr>SHAR</ChrgBr><Cdtr><Nm>Example Creditor</Nm></Cdtr><CdtrAgt><FinInstnId><BICFI>BOFAUS3N</BICFI></FinInstnId></CdtrAgt><Dbtr><Nm>Example Debtor</Nm></Dbtr><DbtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></DbtrAcct><DbtrAgt><FinInstnId><BICFI>DEUTDEFF</BICFI></FinInstnId></DbtrAgt></DrctDbtTxInf>
+  </FIToFICstmrDrctDbt>
+</Document>
